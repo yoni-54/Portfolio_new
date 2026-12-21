@@ -1,41 +1,44 @@
-import React from 'react'
-import { InfiniteMovingCards } from './ui/InfiniteMovingCards'
-import { testimonials } from '@/data'
-import { companies } from '@/data'
+import React from "react";
+import { InfiniteMovingCards } from "./ui/InfiniteMovingCards";
+import { techStack, testimonials } from "@/data";
 const Clients = () => {
   return (
-    <div className= "py-20" id="testimonials">
-        <h1 className="heading">
-            Kind words from 
-            <span className="text-purple"> satisfied clients</span>
-        </h1>
-        <div className="flex flex-col items-center max-lg:mt-10">  
-                <InfiniteMovingCards 
-                items={testimonials}
-                direction="right"
-                speed="slow"
+    <div className="py-20" id="testimonials">
+      <h1 className="heading">
+        Kind words from
+        <span className="text-purple"> satisfied clients & employers</span>
+      </h1>
+      <div className="flex flex-col items-center max-lg:mt-10">
+        <InfiniteMovingCards
+          items={testimonials}
+          direction="right"
+          speed="slow"
+        />
+
+        <div className="mt-16">
+          <h2 className="mb-8 text-center text-2xl font-bold md:text-3xl">
+            My <span className="text-purple">tech stack</span>
+          </h2>
+          <ul className="mx-auto flex max-w-5xl flex-wrap justify-center gap-3 md:gap-4">
+            {techStack.map((technology) => (
+              <li
+                key={technology.id}
+                className="flex items-center gap-3 rounded-full border border-purple/30 bg-slate-950/60 px-5 py-3 text-sm font-medium text-purple shadow-sm shadow-purple/10 transition-colors hover:border-purple hover:bg-purple/10 md:text-base"
+              >
+                <img
+                  src={technology.img}
+                  alt=""
+                  aria-hidden="true"
+                  className="h-7 w-7 shrink-0 object-contain"
                 />
-
-                <div className="flex flex-wrap items-center justify-center gap-4 md:gap-16 max-lg: mt-10">
-                    {companies.map(({id,img,name,nameImg }) => (
-                        <div key={id} className="flex md:max-w-60 max-w-32 gap-2"> 
-                        <img
-                        src={img}
-                        alt={name}
-                        className="md:w-10 w-5"
-                        />
-                        <img
-                        src={nameImg}
-                        alt={name}
-                        className="md:w-24 w-20"
-                        />
-                        </div>
-                    ))}
-                </div>
+                <span>{technology.name}</span>
+              </li>
+            ))}
+          </ul>
         </div>
+      </div>
     </div>
-    )
+  );
+};
 
-}
-
-export default Clients
+export default Clients;
