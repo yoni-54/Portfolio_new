@@ -1,126 +1,133 @@
 export const navItems = [
-    { name: "About", link: "#about" },
-    { name: "Projects", link: "#projects" },
-    { name: "Testimonials", link: "#testimonials" },
-    { name: "Contact", link: "#contact" },
-  ];
-  
-  export const gridItems = [
-    {
-      id: 1,
-      title: " I listen, ask the right questions, and keep communication flowing every step of the way.",
-      description: "",
-      className: "lg:col-span-3 md:col-span-6 md:row-span-4 lg:min-h-[60vh]",
-      imgClassName: "h-full ml-auto",
-      titleClassName: "justify-end text-white",
-      img: "/collaboration.svg",
-      spareImg: "",
-    },
-    {
-      id: 2,
-      title: "I'm flexible with time zone communications",
-      description: "",
-      className: "lg:col-span-2 md:col-span-3 md:row-span-2",
-      imgClassName: "",
-      titleClassName: "justify-start",
-      img: "",
-      spareImg: "",
-    },
-    {
-      id: 3,
-      title: "My tech stack",
-      description: "I constantly try to improve",
-      className: "lg:col-span-2 md:col-span-3 md:row-span-2",
-      imgClassName: "",
-      titleClassName: "justify-center",
-      img: "",
-      spareImg: "",
-    },
-    {
-      id: 4,
-      title: " Tech explorer constantly improving and iterating",
-      description: "",
-      className: "lg:col-span-2 md:col-span-3 md:row-span-1",
-      imgClassName: "",
-      titleClassName: "justify-start",
-      img: "/grid.svg",
-      spareImg: "/code.svg",
-    },
-  
-    {
-      id: 5,
-      title: "Currently working on a solo Project",
-      description: "The Inside Scoop",
-      className: "md:col-span-3 md:row-span-2",
-      imgClassName: "absolute right-0 bottom-0 md:w-96 w-60 bg-indigo-800",
-      titleClassName: "justify-center md:justify-start lg:justify-center",
-      img: "/b5.svg",
-      spareImg: "/grid.svg",
-    },
-    {
-      id: 6,
-      title: "Do you want to contact me?",
-      description: "",
-      className: "lg:col-span-2 md:col-span-3 md:row-span-1",
-      imgClassName: "",
-      titleClassName: "justify-center md:max-w-full max-w-60 text-center",
-      img: "",
-      spareImg: "",
-    },
-  ];
-  
-  export const projects = [
-    {
-      id: 1,
-      title: "Healthcare Platform",
-      des: "This platform helps healthcare providers manage appointments, patient records, and doctors efficiently.",
-      img: "/health.png",
-      iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/appwrite.svg"],
-      link: "https://nextjs-healthcare-app-website.vercel.app/",
-    },
-    {
-      id: 2,
-      title: "MERN Chat App",
-      des: "A real-time messaging application, it allows users to sign up, log in, and chat instantly with others",
-      img: "/p4.png",
-      iconLists: ["/mongodb.svg", "/express-js.svg", "/react.svg", "/nodejs.svg", "/socket-io.svg"],
-      link: "https://mern-chat-app-iota-tan.vercel.app/",
-    },
-    {
-      id: 3,
-      title: "Gift shop website",
-      des: "A Laravel-based gift shop with an admin panel to manage products, categories, and orders.",
-      img: "/giftshop_website.jpg",
-      iconLists: ["/laravel.svg", "/bootstrap.svg", "/mysql.svg"],
-      link: "https://github.com/yoni-54/laravel-giftshop",
-    },
-    {
-      id: 4,
-      title: "Vehicle Management System",
-      des: "A simple C# application that allows users to Create, Read, Update, and Delete vehicles in a fleet.",
-      img: "vms.png",
-      iconLists: ["/c-sharp.svg"],
-      link: "https://github.com/yoni-54/vehicle-managment-system",
-    },
-  ];
-  
-  export const testimonials = [
-    {
+  { name: "About", link: "#about" },
+  { name: "Projects", link: "#projects" },
+  { name: "Testimonials", link: "#testimonials" },
+  { name: "Contact", link: "#contact" },
+];
+
+export const gridItems = [
+  {
+    id: 1,
+    title:
+      " I listen, ask the right questions, and keep communication flowing every step of the way.",
+    description: "",
+    className: "lg:col-span-3 md:col-span-6 md:row-span-4 lg:min-h-[60vh]",
+    imgClassName: "h-full ml-auto",
+    titleClassName: "justify-end text-white",
+    img: "/collaboration.svg",
+    spareImg: "",
+  },
+  {
+    id: 2,
+    title: "I'm flexible with time zone communications",
+    description: "",
+    className: "lg:col-span-2 md:col-span-3 md:row-span-2",
+    imgClassName: "",
+    titleClassName: "justify-start",
+    img: "",
+    spareImg: "",
+  },
+  {
+    id: 3,
+    title: "My tech stack",
+    description: "I constantly try to improve",
+    className: "lg:col-span-2 md:col-span-3 md:row-span-2",
+    imgClassName: "",
+    titleClassName: "justify-center",
+    img: "",
+    spareImg: "",
+  },
+  {
+    id: 4,
+    title: " Tech explorer constantly improving and iterating",
+    description: "",
+    className: "lg:col-span-2 md:col-span-3 md:row-span-1",
+    imgClassName: "",
+    titleClassName: "justify-start",
+    img: "/grid.svg",
+    spareImg: "/code.svg",
+  },
+
+  {
+    id: 5,
+    title: "Currently working on a solo Project",
+    description: "The Inside Scoop",
+    className: "md:col-span-3 md:row-span-2",
+    imgClassName: "absolute right-0 bottom-0 md:w-96 w-60 bg-indigo-800",
+    titleClassName: "justify-center md:justify-start lg:justify-center",
+    img: "/b5.svg",
+    spareImg: "/grid.svg",
+  },
+  {
+    id: 6,
+    title: "Do you want to contact me?",
+    description: "",
+    className: "lg:col-span-2 md:col-span-3 md:row-span-1",
+    imgClassName: "",
+    titleClassName: "justify-center md:max-w-full max-w-60 text-center",
+    img: "",
+    spareImg: "",
+  },
+];
+
+export const projects = [
+  {
+    id: 1,
+    title: "Healthcare Platform",
+    des: "This platform helps healthcare providers manage appointments, patient records, and doctors efficiently.",
+    img: "/health.png",
+    iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/appwrite.svg"],
+    link: "https://nextjs-healthcare-app-website.vercel.app/",
+  },
+  {
+    id: 2,
+    title: "MERN Chat App",
+    des: "A real-time messaging application, it allows users to sign up, log in, and chat instantly with others",
+    img: "/p4.png",
+    iconLists: [
+      "/mongodb.svg",
+      "/express-js.svg",
+      "/react.svg",
+      "/nodejs.svg",
+      "/socket-io.svg",
+    ],
+    link: "https://mern-chat-app-iota-tan.vercel.app/",
+  },
+  {
+    id: 3,
+    title: "Gift shop website",
+    des: "A Laravel-based gift shop with an admin panel to manage products, categories, and orders.",
+    img: "/giftshop_website.jpg",
+    iconLists: ["/laravel.svg", "/bootstrap.svg", "/mysql.svg"],
+    link: "https://github.com/yoni-54/laravel-giftshop",
+  },
+  {
+    id: 4,
+    title: "Vehicle Management System",
+    des: "A simple C# application that allows users to Create, Read, Update, and Delete vehicles in a fleet.",
+    img: "vms.png",
+    iconLists: ["/c-sharp.svg"],
+    link: "https://github.com/yoni-54/vehicle-managment-system",
+  },
+];
+
+export const testimonials = [
+  {
+    quote:
+      "I am pleased to recommend Mr. Yonatan, He demonstrated strong technical skills in writing, debuggin and testing code, consistently delivering quality results on schedule.",
+    name: "Samuel Gizaw",
+    title: "Founder and Manager of Liktera LLC",
+  },
+  {
+    quote:
+      "Collaborating with Yonatan was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Yonatan's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Yonatan is the ideal partner.",
+    name: "Yohannes",
+    title: "Kuraz Technologies",
+  },
+  /*{
       quote:
         "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-      name: "Michael Johnson",
-      title: "Director of AlphaStream Technologies",
-    },
-    {
-      quote:
-        "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-      name: "Yonatan Johnson",
-      title: "Director of AlphaStream Technologies",
-    },
-    {
-      quote:
-        "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-      name: "Yonatan Daniel",
+      name: "Ahmed",
       title: "Director of AlphaStream Technologies",
     },
     {
@@ -134,87 +141,99 @@ export const navItems = [
         "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
       name: "Tsion Ayele",
       title: "Director of AlphaStream Technologies",
-    },
-  ];
-  
-  export const companies = [
-    {
-      id: 1,
-      name: "cloudinary",
-      img: "/cloud.svg",
-      nameImg: "/cloudName.svg",
-    },
-    {
-      id: 2,
-      name: "appwrite",
-      img: "/app.svg",
-      nameImg: "/appName.svg",
-    },
-    {
-      id: 3,
-      name: "HOSTINGER",
-      img: "/host.svg",
-      nameImg: "/hostName.svg",
-    },
-    {
-      id: 4,
-      name: "stream",
-      img: "/s.svg",
-      nameImg: "/streamName.svg",
-    },
-    {
-      id: 5,
-      name: "docker.",
-      img: "/dock.svg",
-      nameImg: "/dockerName.svg",
-    },
-  ];
-  
-  export const workExperience = [
-    {
-      id: 1,
-      title: "Frontend Engineer Intern",
-      desc: "Assisted in the development of a web-based platform using React.js, enhancing interactivity.",
-      className: "md:col-span-2",
-      thumbnail: "/exp1.svg",
-    },
-    {
-      id: 2,
-      title: "Mobile App Dev - JSM Tech",
-      desc: "Designed and developed mobile app for both iOS & Android platforms using React Native.",
-      className: "md:col-span-2", // change to md:col-span-2
-      thumbnail: "/exp2.svg",
-    },
-    {
-      id: 3,
-      title: "Freelance App Dev Project",
-      desc: "Led the dev of a mobile app for a client, from initial concept to deployment on app stores.",
-      className: "md:col-span-2", // change to md:col-span-2
-      thumbnail: "/exp3.svg",
-    },
-    {
-      id: 4,
-      title: "Lead Frontend Developer",
-      desc: "Developed and maintained user-facing features using modern frontend technologies.",
-      className: "md:col-span-2",
-      thumbnail: "/exp4.svg",
-    },
-  ];
-  
-  export const socialMedia = [
-    {
-      id: 1,
-      img: "/git.svg",
-      link: "https://github.com/yoni-54",
-    },
-    {
-      id: 2,
-      img: "/telegram.svg",
-      link: "https://t.me/Yoni_54",
-    },
-    {
-      id: 3,
-      img: "/link.svg",
-      link: "https://www.linkedin.com/in/yonatan-daniel54",
-    },
-  ];
+    }, */
+];
+
+export const companies = [
+  {
+    id: 1,
+    name: "cloudinary",
+    img: "/cloud.svg",
+    nameImg: "/cloudName.svg",
+  },
+  {
+    id: 2,
+    name: "appwrite",
+    img: "/app.svg",
+    nameImg: "/appName.svg",
+  },
+  {
+    id: 3,
+    name: "HOSTINGER",
+    img: "/host.svg",
+    nameImg: "/hostName.svg",
+  },
+  {
+    id: 4,
+    name: "stream",
+    img: "/s.svg",
+    nameImg: "/streamName.svg",
+  },
+  {
+    id: 5,
+    name: "docker.",
+    img: "/dock.svg",
+    nameImg: "/dockerName.svg",
+  },
+];
+
+export const techStack = [
+  { id: 1, name: "MERN Stack", img: "/mongodb.svg" },
+  { id: 2, name: "Laravel", img: "/laravel.svg" },
+  { id: 3, name: "Python", img: "/python.svg" },
+  { id: 4, name: "Next.js", img: "/next.svg" },
+  { id: 5, name: "MySQL", img: "/mysql.svg" },
+  { id: 6, name: "Tailwind CSS", img: "/tail.svg" },
+  { id: 7, name: "C#", img: "/c-sharp.svg" },
+  { id: 8, name: "TypeScript", img: "/ts.svg" },
+  { id: 9, name: "Java", img: "/java.svg" },
+];
+
+export const workExperience = [
+  {
+    id: 1,
+    title: "Frontend Engineer Intern",
+    desc: "Assisted in the development of a web-based platform using React.js, enhancing interactivity.",
+    className: "md:col-span-2",
+    thumbnail: "/exp1.svg",
+  },
+  {
+    id: 2,
+    title: "Mobile App Dev - JSM Tech",
+    desc: "Designed and developed mobile app for both iOS & Android platforms using React Native.",
+    className: "md:col-span-2", // change to md:col-span-2
+    thumbnail: "/exp2.svg",
+  },
+  {
+    id: 3,
+    title: "Freelance App Dev Project",
+    desc: "Led the dev of a mobile app for a client, from initial concept to deployment on app stores.",
+    className: "md:col-span-2", // change to md:col-span-2
+    thumbnail: "/exp3.svg",
+  },
+  {
+    id: 4,
+    title: "Lead Frontend Developer",
+    desc: "Developed and maintained user-facing features using modern frontend technologies.",
+    className: "md:col-span-2",
+    thumbnail: "/exp4.svg",
+  },
+];
+
+export const socialMedia = [
+  {
+    id: 1,
+    img: "/git.svg",
+    link: "https://github.com/yoni-54",
+  },
+  {
+    id: 2,
+    img: "/telegram.svg",
+    link: "https://t.me/Yoni_54",
+  },
+  {
+    id: 3,
+    img: "/link.svg",
+    link: "https://www.linkedin.com/in/yonatan-daniel54",
+  },
+];
