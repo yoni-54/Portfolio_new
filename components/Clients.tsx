@@ -19,22 +19,30 @@ const Clients = () => {
           <h2 className="mb-8 text-center text-2xl font-bold md:text-3xl">
             My <span className="text-purple">tech stack</span>
           </h2>
-          <ul className="mx-auto flex max-w-5xl flex-wrap justify-center gap-3 md:gap-4">
-            {techStack.map((technology) => (
-              <li
-                key={technology.id}
-                className="flex items-center gap-3 rounded-full border border-purple/30 bg-slate-950/60 px-5 py-3 text-sm font-medium text-purple shadow-sm shadow-purple/10 transition-colors hover:border-purple hover:bg-purple/10 md:text-base"
-              >
-                <img
-                  src={technology.img}
-                  alt=""
-                  aria-hidden="true"
-                  className="h-7 w-7 shrink-0 object-contain"
-                />
-                <span>{technology.name}</span>
-              </li>
-            ))}
-          </ul>
+          <div className="scroller relative z-20 w-screen overflow-hidden [mask-image:linear-gradient(to_right,transparent,white_10%,white_90%,transparent)]">
+            <ul
+              aria-label="Technologies in my tech stack"
+              className="flex w-max min-w-full shrink-0 flex-nowrap gap-4 py-4 animate-scroll hover:[animation-play-state:paused]"
+            >
+              {[...techStack, ...techStack].map((technology, index) => (
+                <li
+                  key={`${technology.id}-${index}`}
+                  aria-hidden={index >= techStack.length}
+                  className="flex w-40 shrink-0 flex-col items-center justify-center gap-3 rounded-2xl border border-zinc-800 bg-[rgb(4,7,29)] px-5 py-6 text-center shadow-lg shadow-slate-950/20 md:w-48"
+                >
+                  <img
+                    src={technology.img}
+                    alt=""
+                    aria-hidden="true"
+                    className="h-9 w-9 shrink-0 object-contain"
+                  />
+                  <span className="text-sm font-medium text-purple md:text-base">
+                    {technology.name}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </div>
     </div>

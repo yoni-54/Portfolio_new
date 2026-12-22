@@ -179,14 +179,17 @@ export const companies = [
 
 export const techStack = [
   { id: 1, name: "MERN Stack", img: "/mongodb.svg" },
-  { id: 2, name: "Laravel", img: "/laravel.svg" },
+  { id: 2, name: "Next.js", img: "/next.svg" },
   { id: 3, name: "Python", img: "/python.svg" },
-  { id: 4, name: "Next.js", img: "/next.svg" },
-  { id: 5, name: "MySQL", img: "/mysql.svg" },
+  { id: 4, name: "React", img: "/react.svg" },
+  { id: 5, name: "Express.js", img: "/express-js.svg" },
   { id: 6, name: "Tailwind CSS", img: "/tail.svg" },
-  { id: 7, name: "C#", img: "/c-sharp.svg" },
-  { id: 8, name: "TypeScript", img: "/ts.svg" },
-  { id: 9, name: "Java", img: "/java.svg" },
+  { id: 7, name: "Laravel", img: "/laravel.svg" },
+  { id: 8, name: "MySQL", img: "/mysql.svg" },
+  { id: 9, name: "PostgreSQL", img: "/postgres.svg" },
+  { id: 10, name: "C#", img: "/c-sharp.svg" },
+  { id: 11, name: "TypeScript", img: "/ts.svg" },
+  { id: 12, name: "Java", img: "/java.svg" },
 ];
 
 export const workExperience = [
