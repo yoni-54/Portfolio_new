@@ -6,7 +6,7 @@ const Clients = () => {
     <div className="py-20" id="testimonials">
       <h1 className="heading">
         Kind words from
-        <span className="text-purple"> satisfied clients & employers</span>
+        <span className="heading-accent"> satisfied clients & employers</span>
       </h1>
       <div className="flex flex-col items-center max-lg:mt-10">
         <InfiniteMovingCards
@@ -17,7 +17,7 @@ const Clients = () => {
 
         <div className="mt-16">
           <h2 className="mb-8 text-center text-2xl font-bold md:text-3xl">
-            My <span className="text-purple">tech stack</span>
+            My <span className="heading-accent">tech stack</span>
           </h2>
           <div className="scroller relative z-20 w-screen overflow-hidden [mask-image:linear-gradient(to_right,transparent,white_10%,white_90%,transparent)]">
             <ul

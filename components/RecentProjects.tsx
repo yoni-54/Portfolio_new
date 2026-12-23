@@ -8,7 +8,7 @@ const RecentProjects = () => {
         <div className= "py-20" id="projects">
             <h1 className="heading">
                 A small selection of {' '}
-                <span className="text-purple">recent projects</span>
+                <span className="heading-accent">recent projects</span>
             </h1>
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-16 gap-y-12 mt-10 px-4">
         {projects.map(({ id, title, des, img, iconLists, link }) => (
