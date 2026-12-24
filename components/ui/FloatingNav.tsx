@@ -1,11 +1,6 @@
 "use client";
-import React, { useState } from "react";
-import {
-  motion,
-  AnimatePresence,
-  useScroll,
-  useMotionValueEvent,
-} from "framer-motion";
+
+import React, { useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
 import Link from "next/link";
 
@@ -20,63 +15,70 @@ export const FloatingNav = ({
   }[];
   className?: string;
 }) => {
-  const { scrollYProgress } = useScroll();
+  const [activeLink, setActiveLink] = useState(navItems[0]?.link ?? "");
 
-  const [visible, setVisible] = useState(false);
+  useEffect(() => {
+    const updateActiveLink = () => {
+      const sections = navItems
+        .map((item) => document.querySelector(item.link))
+        .filter((section): section is Element => section !== null);
 
-  useMotionValueEvent(scrollYProgress, "change", (current) => {
-    // Check if current is not undefined and is a number
-    if (typeof current === "number") {
-      let direction = current! - scrollYProgress.getPrevious()!;
+      const activeSection = [...sections].reverse().find((section) => {
+        const top = section.getBoundingClientRect().top;
+        return top <= window.innerHeight * 0.35;
+      });
 
-      if (scrollYProgress.get() < 0.05) {
-        setVisible(false);
-      } else {
-        if (direction < 0) {
-          setVisible(true);
-        } else {
-          setVisible(false);
-        }
-      }
-    }
-  });
+      setActiveLink(
+        activeSection
+          ? `#${activeSection.id}`
+          : navItems[0]?.link ?? "",
+      );
+    };
+
+    updateActiveLink();
+    window.addEventListener("scroll", updateActiveLink, { passive: true });
+    window.addEventListener("resize", updateActiveLink);
+
+    return () => {
+      window.removeEventListener("scroll", updateActiveLink);
+      window.removeEventListener("resize", updateActiveLink);
+    };
+  }, [navItems]);
 
   return (
-    <AnimatePresence mode="wait">
-      <motion.div
-        initial={{
-          opacity: 1,
-          y: -100,
-        }}
-        animate={{
-          y: visible ? 0 : -100,
-          opacity: visible ? 1 : 0,
-        }}
-        transition={{
-          duration: 0.2,
-        }}
-        className={cn(
-          "flex max-w-fit  fixed top-10 inset-x-0 mx-auto border rounded-full shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] z-[5000] px-10 py-5 items-center justify-center space-x-4 border-white/[0.2] bg-black-100",
-          className
-        )}
-      >
-        {navItems.map((navItem: any, idx: number) => (
-          <Link
-            key={`link=${idx}`}
-            href={navItem.link}
-            className={cn(
-              "relative dark:text-neutral-50 items-center flex space-x-1 text-white dark:hover:text-neutral-300 hover:text-neutral-500"
-            )}
-          >
-            <span className="flex items-center gap-2 text-sm">
-              {navItem.icon} {navItem.name}
-              {idx !== navItems.length - 1 && (
-              <span className="dark:text-neutral-50">|</span>
-            ) }
-            </span>
-          </Link>
-        ))}        
-      </motion.div>
-    </AnimatePresence>
+    <nav
+      aria-label="Main navigation"
+      className={cn(
+        "fixed left-1/2 top-4 z-[5000] -translate-x-1/2 rounded-full border border-white/40 bg-slate-950/75 px-2 py-2 shadow-[0_12px_40px_rgba(15,23,42,0.28)] backdrop-blur-xl sm:px-3",
+        className,
+      )}
+    >
+      <ul className="flex items-center gap-1 sm:gap-2">
+        {navItems.map((navItem) => {
+          const isActive = activeLink === navItem.link;
+
+          return (
+            <li key={navItem.link}>
+              <Link
+                href={navItem.link}
+                title={navItem.name}
+                onClick={() => setActiveLink(navItem.link)}
+                className={cn(
+                  "flex items-center gap-2 rounded-full px-3 py-2 text-sm font-semibold transition-colors duration-200 sm:px-4",
+                  isActive
+                    ? "bg-white/15 text-white shadow-inner"
+                    : "text-slate-200 hover:bg-white/10 hover:text-white",
+                )}
+              >
+                <span className="text-base" aria-hidden="true">
+                  {navItem.icon}
+                </span>
+                <span className="hidden sm:inline">{navItem.name}</span>
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </nav>
   );
 };

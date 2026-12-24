@@ -21,9 +21,14 @@ const Experience = () => {
                     <div className="flex lg:flex-row flex-col lg:items-center p-3 py-6 md:p-5 lg:p-10 gap-2">
                         <img src={card.thumbnail} alt={card.thumbnail} className="lg:w-32 md:w-20 w-16"/>
                         <div className="lg:ms-5">
-                            <h1 className="text-start text-xl md:text-2xl font-bold">
+                            <h2 className="text-start text-xl md:text-2xl font-bold">
                                 {card.title}
-                            </h1>
+                            </h2>
+                            <p className="mt-1 text-start font-semibold text-purple">
+                                {card.company}
+                                <span className="mx-2 text-white/50">|</span>
+                                <span className="text-sm font-medium text-white/70">{card.period}</span>
+                            </p>
                             <p className="text-start text-white-100 mt-3 font-semibold">
                                 {card.desc}
                             </p>
