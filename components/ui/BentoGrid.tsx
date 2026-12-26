@@ -1,11 +1,12 @@
 "use client";
 
 import { cn } from "@/lib/utils";
+import Image from "next/image";
 import { BackgroundGradientAnimation } from "./GradientBg";
 import { GlobeDemo } from "./GridGlobe";
 import { useState } from "react";
-import animationData from '@/data/confetti.json';
-//import Lottie from "react-lottie";
+import animationData from "@/data/confetti.json";
+import Lottie from "lottie-react";
 import MagicButton from "./MagicButton";
 import { IoCopyOutline } from "react-icons/io5";
 
@@ -50,10 +51,20 @@ export const BentoGridItem = ({
   spareImg?: string;
 }) => {
     const [copied, setCopied] = useState(false);
+    const [copyFailed, setCopyFailed] = useState(false);
+    const [copyCount, setCopyCount] = useState(0);
 
-    const handleCopy = () => {
-        navigator.clipboard.writeText('yonatan.daniel54@gmail.com');
-        setCopied(true);
+    const handleCopy = async () => {
+        try {
+            await navigator.clipboard.writeText("yonatan.daniel54@gmail.com");
+            setCopied(true);
+            setCopyFailed(false);
+            setCopyCount((count) => count + 1);
+        } catch (error) {
+            console.error("Could not copy email address to clipboard.", error);
+            setCopied(false);
+            setCopyFailed(true);
+        }
     }
   return (
     <div
@@ -69,19 +80,25 @@ export const BentoGridItem = ({
         <div className={`${id === 6 && 'flex justify-center'} h-full`}>
             <div className="w-full h-full absolute">
                 {img && (
-                    <img
-                    src= {img}
-                    alt={img}
-                    className={cn(imgClassName, 'object-cover, object center')}
+                    <Image
+                    src={img}
+                    alt=""
+                    width={800}
+                    height={800}
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className={cn("h-auto w-auto object-cover object-center", imgClassName)}
                     />
                 )}
             </div>
             <div className={`absolute right-0 -bottom-5 ${id === 5 && 'w-full opacity-80'}`}>
                 {spareImg && (
-                    <img
-                    src= {spareImg}
-                    alt={spareImg}
-                    className={'object-cover, object center w-full h-full'}
+                    <Image
+                    src={spareImg}
+                    alt=""
+                    width={500}
+                    height={500}
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="h-full w-full object-cover object-center"
                     />
                 )}
             </div>
@@ -125,27 +142,32 @@ export const BentoGridItem = ({
 
             {id === 6 && (
                 <div className="mt-5 relative">
-                    <div className={`absolute -botom-5 right-0`}>
-                        {/* <Lottie options={{
-                            loop: copied,
-                            autoplay: copied,
-                            animationData,
-                            rendererSettings: {
-                                preserveAspectRatio: 'xMidYMid slice',
-                            }
-                        }}/> */}
-                    </div>
                     <MagicButton
-        title={copied ? 'Emai copied' : 'Copy my email'}
+        title={copyFailed ? "Copy failed" : copied ? "Email copied" : "Copy my email"}
         icon={<IoCopyOutline/>}
         position="left"
         otherClasses="!bg=[#161a31]"
         handleClick={handleCopy}
         />
+                    {copyFailed && (
+                        <p role="status" className="mt-2 text-sm text-white">
+                            Clipboard access failed. Try copying from a secure (HTTPS) page.
+                        </p>
+                    )}
                 </div>
             )}
         </div>
     </div>
+    {id === 6 && copyCount > 0 && (
+        <Lottie
+            key={copyCount}
+            animationData={animationData}
+            loop={false}
+            autoplay
+            className="pointer-events-none absolute inset-0 z-20"
+            style={{ width: "100%", height: "100%" }}
+        />
+    )}
 </div>
 
   );
