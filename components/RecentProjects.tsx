@@ -27,7 +27,7 @@ const RecentProjects = () => {
                                 {title}
                             </h1>
 
-                            <p className="text-white lg:text-xl lg:font-normal font-light text-sm line-clamp-2">
+                            <p className="text-white lg:text-xl lg:font-normal font-light text-sm">
                                 {des}
                             </p>
                             <div className="flex items-center justify-between mt-7 mb-3">
