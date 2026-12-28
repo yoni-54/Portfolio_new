@@ -95,19 +95,25 @@ export const projects = [
   },
   {
     id: 3,
+    title: "Foundly",
+    des: "Foundly is a web-based lost-and-found platform. It allows users to report lost or found items, upload photos, browse listings, and connect directly with item owners through real-time messaging.",
+    img: "/foundly.png",
+    iconLists: [
+      "/next.svg",
+      "/ts.svg",
+      "/tail.svg",
+      "/supabase.svg",
+      "/auth0.svg",
+    ],
+    link: "https://github.com/yoni-54/foundly",
+  },
+  {
+    id: 4,
     title: "Gift shop website",
     des: "A Laravel-based gift shop with an admin panel to manage products, categories, and orders.",
     img: "/giftshop_website.jpg",
     iconLists: ["/laravel.svg", "/bootstrap.svg", "/mysql.svg"],
     link: "https://github.com/yoni-54/laravel-giftshop",
-  },
-  {
-    id: 4,
-    title: "Vehicle Management System",
-    des: "A simple C# application that allows users to Create, Read, Update, and Delete vehicles in a fleet.",
-    img: "vms.png",
-    iconLists: ["/c-sharp.svg"],
-    link: "https://github.com/yoni-54/vehicle-managment-system",
   },
 ];
 
