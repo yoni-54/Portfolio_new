@@ -105,7 +105,7 @@ export const projects = [
       "/supabase.svg",
       "/auth0.svg",
     ],
-    link: "https://github.com/yoni-54/foundly",
+    link: "https://foundly-co.vercel.app/",
   },
   {
     id: 4,
