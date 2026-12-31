@@ -120,7 +120,7 @@ export const projects = [
 export const testimonials = [
   {
     quote:
-      "I am pleased to recommend Yonatan, who worked at Liktera LLC. He contributed to backend and database development for a web project, and collaborated with others on API integration and full-stack development. He demonstrated strong skills in writing, debugging, and testing code, consistently delivering quality work on schedule. Yonatan also showed exemplary professionalism, clear communication, and strong problem-solving abilities, both independently and as part of a team. I am confident he will be a valuable asset to any organization.",
+      "I am pleased to recommend Yonatan, who worked at Liktera LLC. He contributed to frontend, backend and database development for a web project, and collaborated with others on API integration and full-stack development. He demonstrated strong skills in writing, debugging, and testing code, consistently delivering quality work on schedule. Yonatan also showed exemplary professionalism, clear communication, and strong problem-solving abilities, both independently and as part of a team. I am confident he will be a valuable asset to any organization.",
     name: "Samuel Gizaw",
     title: "Founder and Manager of Liktera LLC",
   },

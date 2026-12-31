@@ -50,22 +50,22 @@ export const BentoGridItem = ({
   titleClassName?: string;
   spareImg?: string;
 }) => {
-    const [copied, setCopied] = useState(false);
-    const [copyFailed, setCopyFailed] = useState(false);
-    const [copyCount, setCopyCount] = useState(0);
+  const [copied, setCopied] = useState(false);
+  const [copyFailed, setCopyFailed] = useState(false);
+  const [copyCount, setCopyCount] = useState(0);
 
-    const handleCopy = async () => {
-        try {
-            await navigator.clipboard.writeText("yonatan.daniel54@gmail.com");
-            setCopied(true);
-            setCopyFailed(false);
-            setCopyCount((count) => count + 1);
-        } catch (error) {
-            console.error("Could not copy email address to clipboard.", error);
-            setCopied(false);
-            setCopyFailed(true);
-        }
+  const handleCopy = async () => {
+    try {
+      await navigator.clipboard.writeText("yonatan.daniel54@gmail.com");
+      setCopied(true);
+      setCopyFailed(false);
+      setCopyCount((count) => count + 1);
+    } catch (error) {
+      console.error("Could not copy email address to clipboard.", error);
+      setCopied(false);
+      setCopyFailed(true);
     }
+  };
   return (
     <div
       className={cn(
@@ -75,100 +75,117 @@ export const BentoGridItem = ({
       style={{
         background: "linear-gradient(135deg, #a2c4f8 0%, #89e0cf 100%)",
       }}
-      
     >
-        <div className={`${id === 6 && 'flex justify-center'} h-full`}>
-            <div className="w-full h-full absolute">
-                {img && (
-                    <Image
-                    src={img}
-                    alt=""
-                    width={800}
-                    height={800}
-                    sizes="(max-width: 768px) 100vw, 50vw"
-                    className={cn("h-auto w-auto object-cover object-center", imgClassName)}
-                    />
-                )}
-            </div>
-            <div className={`absolute right-0 -bottom-5 ${id === 5 && 'w-full opacity-80'}`}>
-                {spareImg && (
-                    <Image
-                    src={spareImg}
-                    alt=""
-                    width={500}
-                    height={500}
-                    sizes="(max-width: 768px) 100vw, 50vw"
-                    className="h-full w-full object-cover object-center"
-                    />
-                )}
-            </div>
-            {id === 6 && (
-                <BackgroundGradientAnimation>
-                    <div
-                    className="absolute z-50 flex items-center justify-center text-white font-bold"
-                    />
-                </BackgroundGradientAnimation>
-            )}
-            <div className={cn(
-                titleClassName, 'group-hover/bento:translate-x-2 transition duration-200 relative md:h-full min-h-40 flex flex-col px-5 p-5 lg:p-10'
-            )}>
-                <div className="font-sans text-sm font-extralight text-white md:text-xs lg:text-base z-10">
-                    {description}
-                </div>
-                <div className="font-sans font-bold text-lg lg:text-3xl max-w-96 z-10">
-          {title}
+      <div className={`${id === 6 && "flex justify-center"} h-full`}>
+        <div className="w-full h-full absolute">
+          {img && (
+            <Image
+              src={img}
+              alt=""
+              width={800}
+              height={800}
+              sizes="(max-width: 768px) 100vw, 50vw"
+              className={cn(
+                "h-auto w-auto object-cover object-center",
+                imgClassName,
+              )}
+            />
+          )}
         </div>
-            {id === 2 && <GlobeDemo/>}
-            {id === 3 && (
-                <div className="flex gap-1 lg:gap-5 w-fit absolute top-0 -right-3 lg:-right-2 lg:h-[600px]">
-                   <div className="flex flex-col gap-3 lg:gap-6">
-                    {['MERN', 'Next.js', 'Typescript'].map((item) => (
-                        <span key={item} className="py-2  lg:px-3 px-3 text-xs lg:text-base opacity-50 lg:opacity-100 rounded-lg text-center bg-[#10132E]">
-                            {item}
-                        </span>
-                    ))}
-                    <span className="py-4 px-3 rounded-lg text-center bg-[#10132e]"/>
-                   </div>
-                   <div className="flex flex-col gap-3 lg:gap-6">
-                   <span className="py-4 px-3 rounded-lg text-center bg-[#10132e]"/>
-                    {['Laravel', 'MySQL', 'C#'].map((item) => (
-                        <span key={item} className="py-2  lg:px-3 px-3 text-xs lg:text-base opacity-50 lg:opacity-100 rounded-lg text-center bg-[#10132E]">
-                            {item}
-                        </span>
-                    ))}
-                   </div>
-                </div>
-            )}
+        <div
+          className={`absolute right-0 -bottom-5 ${id === 5 && "w-full opacity-80"}`}
+        >
+          {spareImg && (
+            <Image
+              src={spareImg}
+              alt=""
+              width={500}
+              height={500}
+              sizes="(max-width: 768px) 100vw, 50vw"
+              className="h-full w-full object-cover object-center"
+            />
+          )}
+        </div>
+        {id === 6 && (
+          <BackgroundGradientAnimation>
+            <div className="absolute z-50 flex items-center justify-center text-white font-bold" />
+          </BackgroundGradientAnimation>
+        )}
+        <div
+          className={cn(
+            titleClassName,
+            "group-hover/bento:translate-x-2 transition duration-200 relative md:h-full min-h-40 flex flex-col px-5 p-5 lg:p-10",
+          )}
+        >
+          <div className="font-sans text-sm font-extralight text-white md:text-xs lg:text-base z-10">
+            {description}
+          </div>
+          <div className="font-sans font-bold text-lg lg:text-3xl max-w-96 z-10">
+            {title}
+          </div>
+          {id === 2 && <GlobeDemo />}
+          {id === 3 && (
+            <div className="flex gap-1 lg:gap-5 w-fit absolute top-0 -right-3 lg:-right-2 lg:h-[600px]">
+              <div className="flex flex-col gap-3 lg:gap-6">
+                {["MERN", "Next.js", "Typescript"].map((item) => (
+                  <span
+                    key={item}
+                    className="py-2  lg:px-3 px-3 text-xs lg:text-base opacity-50 lg:opacity-100 rounded-lg text-center bg-[#10132E]"
+                  >
+                    {item}
+                  </span>
+                ))}
+                <span className="py-4 px-3 rounded-lg text-center bg-[#10132e]" />
+              </div>
+              <div className="flex flex-col gap-3 lg:gap-6">
+                <span className="py-4 px-3 rounded-lg text-center bg-[#10132e]" />
+                {["NestJS", "PostgresSQL", "C#"].map((item) => (
+                  <span
+                    key={item}
+                    className="py-2  lg:px-3 px-3 text-xs lg:text-base opacity-50 lg:opacity-100 rounded-lg text-center bg-[#10132E]"
+                  >
+                    {item}
+                  </span>
+                ))}
+              </div>
+            </div>
+          )}
 
-            {id === 6 && (
-                <div className="mt-5 relative">
-                    <MagicButton
-        title={copyFailed ? "Copy failed" : copied ? "Email copied" : "Copy my email"}
-        icon={<IoCopyOutline/>}
-        position="left"
-        otherClasses="!bg=[#161a31]"
-        handleClick={handleCopy}
-        />
-                    {copyFailed && (
-                        <p role="status" className="mt-2 text-sm text-white">
-                            Clipboard access failed. Try copying from a secure (HTTPS) page.
-                        </p>
-                    )}
-                </div>
-            )}
+          {id === 6 && (
+            <div className="mt-5 relative">
+              <MagicButton
+                title={
+                  copyFailed
+                    ? "Copy failed"
+                    : copied
+                      ? "Email copied"
+                      : "Copy my email"
+                }
+                icon={<IoCopyOutline />}
+                position="left"
+                otherClasses="!bg=[#161a31]"
+                handleClick={handleCopy}
+              />
+              {copyFailed && (
+                <p role="status" className="mt-2 text-sm text-white">
+                  Clipboard access failed. Try copying from a secure (HTTPS)
+                  page.
+                </p>
+              )}
+            </div>
+          )}
         </div>
-    </div>
-    {id === 6 && copyCount > 0 && (
+      </div>
+      {id === 6 && copyCount > 0 && (
         <Lottie
-            key={copyCount}
-            animationData={animationData}
-            loop={false}
-            autoplay
-            className="pointer-events-none absolute inset-0 z-20"
-            style={{ width: "100%", height: "100%" }}
+          key={copyCount}
+          animationData={animationData}
+          loop={false}
+          autoplay
+          className="pointer-events-none absolute inset-0 z-20"
+          style={{ width: "100%", height: "100%" }}
         />
-    )}
-</div>
-
+      )}
+    </div>
   );
 };
