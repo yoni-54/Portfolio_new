@@ -120,34 +120,16 @@ export const projects = [
 export const testimonials = [
   {
     quote:
-      "I am pleased to recommend Yonatan, who worked at Liktera LLC. He contributed to frontend, backend and database development for a web project, and collaborated with others on API integration and full-stack development. He demonstrated strong skills in writing, debugging, and testing code, consistently delivering quality work on schedule. Yonatan also showed exemplary professionalism, clear communication, and strong problem-solving abilities, both independently and as part of a team. I am confident he will be a valuable asset to any organization.",
+      "I am pleased to recommend Yonatan, who worked with us at Liktera LLC. He contributed to frontend, backend, and database development, while also collaborating with the team on API integration and full-stack implementation. He demonstrated strong problem-solving skills, attention to detail, and the ability to write, debug, and test quality code. His professionalism, communication, and commitment to meeting deadlines made him a valuable member of the team. I am confident he will bring the same dedication and technical ability to any organization.",
     name: "Samuel Gizaw",
-    title: "Founder and Manager of Liktera LLC",
+    title: "Founder & Manager, Liktera LLC",
   },
   {
     quote:
-      "Collaborating with Yonatan was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Yonatan's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Yonatan is the ideal partner.",
+      "Working with Yonatan was a great experience. His professionalism, responsiveness, and dedication to delivering quality results stood out throughout our collaboration. He approaches development with enthusiasm, takes pride in his work, and consistently demonstrates a willingness to solve problems and deliver effective solutions. I would gladly recommend him to anyone looking for a dedicated and skilled developer.",
     name: "Yohannes",
     title: "Kuraz Technologies",
   },
-  /*{
-      quote:
-        "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-      name: "Ahmed",
-      title: "Director of AlphaStream Technologies",
-    },
-    {
-      quote:
-        "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-      name: "Daniel Abdissa",
-      title: "Director of AlphaStream Technologies",
-    },
-    {
-      quote:
-        "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-      name: "Tsion Ayele",
-      title: "Director of AlphaStream Technologies",
-    }, */
 ];
 
 export const companies = [
